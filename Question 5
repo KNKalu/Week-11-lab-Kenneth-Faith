@@ -1,14 +1,11 @@
-
-#'  
-#' Estimating hourly bike request/arrival rates
-#'  
-#' @description simulates the probability of winning a singular 
-#' betting game round 
-#'   
-#' @param bike_df data frame (start station, end station, start time, end time)
-#' @param bet_size window_start observation window start
-#' @param win_prob window_end observation window end
-#' 
+#' @description
+#' Function generating station inventories and bike availability
+#' based on start & end-time pairs in the raw_bike data frame
+#' @param data data frame, consisting of start_station,
+#' end_station, start_time, end_time
+#' @param window_start character, a ymd_hms time in character quotes
+#' @param window_end character, a ymd_hms time in character quotes
+#'
 #' 
 #' @return data frame with origin, destination, hour, observed rate, 
 #' availability, rate
